@@ -168,3 +168,32 @@ footer{
   color:#777d74;
   font-size:20px;
 }
+@media  screen and (max-width: 600px){
+  .nav_links{
+        flex-direction:column;
+        list-style-type: none;
+        justify-content: center;
+        gap: 0px;
+        align-items: center;
+    }
+    .navbar{
+        flex-direction:column;
+        gap: 0px;
+        padding:0 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar li:nth-child(1){
+        margin-top: 0px;
+
+    }
+    .logo-box{
+        position:relative;
+        left:12px;
+        gap: 1px;
+        justify-content: center;
+        align-items: center;
+        margin-bottom:0px
+    }
+
+}
