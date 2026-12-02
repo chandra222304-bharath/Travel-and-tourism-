@@ -1,0 +1,170 @@
+.nav-container {
+  background-color: #F2F2EC;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.travel_logo {
+  height: 65px;
+  padding: 4px;
+  transition: transform 0.3s ease;
+}
+
+.travel_logo:hover {
+  transform: scale(1.05);
+}
+
+.nav_links {
+  list-style-type: none;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.nav_links li {
+  position: relative;
+}
+
+.nav_links a {
+  text-decoration: none;
+  color: #b68b55;
+  font-weight: 500;
+  padding: 6px 2px;
+  display: inline-block;
+  font-size: 18px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.nav_links a:hover {
+  color: rgb(12, 62, 12);
+  transform: translateY(-2px);
+}
+
+.page-banner{
+  padding:75px 0;
+  text-align:center;
+  margin:8px 0;
+  background-color:#e9eee7;
+}
+.container{
+  width:min(1160px,90%);
+  margin:auto
+}
+.kicker{
+  font-size:25px;
+  font-weight:700;
+  color:#b68b55;
+}
+.section{
+  padding:88px 0
+}
+.split{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:65px;
+  align-items:center
+}
+.copy p{
+  margin:18px 0;
+  background:#F2F2EC;
+}
+.copy ul{
+  padding-left:20px;
+  margin:16px 0 24px;
+  background:#F2F2EC;
+}
+.copy li{
+  padding:5px 0;
+  background:#F2F2EC;
+}
+.note{
+  padding:14px 17px;
+  color:#193a33;
+  font-size:.9rem;
+  margin:18px 0
+}
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px
+}
+.full{
+  grid-column:1/-1
+}
+.form-panel{
+  background:#fff;
+  padding:32px;
+  box-shadow:0 8px 30px #20332d0c
+}
+.field label{
+  display:block;
+  font-size:.72rem;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  font-weight:700;
+  color:black;
+  margin-bottom:7px
+}
+
+.field textarea{
+  min-height:130px;
+  
+}
+.btn{
+  display:inline-block;
+  border:0;
+  border-radius:3px;
+  background:#193a33;
+  color:#fff;
+  padding:13px 22px;
+  font:600 .88rem 'DM Sans',sans-serif;
+  letter-spacing:.2px;
+  cursor:pointer;
+  transition:.2s
+}
+.btn:hover{
+  background:#203f32;
+  transform:translateY(-1px)
+}
+footer{
+    background-color:#1f3b35;
+    color:white;
+    padding:20px 0 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    font-family: "Playfair Display";
+    text-align:center;
+
+
+.font{
+  font-size:large;
+}
+}
+.page-banner h1{
+  font-family:"Playfair Display"; 
+  color:#20332d;
+  font-size:35px;
+}
+.page-banner p{
+  color:#777d74;
+  font-size:20px;
+}
