@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Destiny Travel</title>
+  <desc id="desc">Premium travel logo with a gold compass sun and navy wordmark Destiny.</desc>
+  <rect width="1200" height="420" fill="#F8F6F0"/>
+  <g transform="translate(130 95)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="112" cy="112" r="96" stroke="#122B3A" stroke-width="4"/>
+    <path d="M112 30 L128 98 L194 112 L128 126 L112 194 L96 126 L30 112 L96 98 Z" fill="#C59A54" stroke="#C59A54" stroke-width="2"/>
+    <circle cx="112" cy="112" r="8" fill="#F8F6F0" stroke="#F8F6F0" stroke-width="2"/>
+    <path d="M50 164 C70 144 88 139 112 140 C137 141 153 131 174 106" stroke="#122B3A" stroke-width="4"/>
+    <circle cx="174" cy="106" r="5" fill="#122B3A" stroke="#122B3A"/>
+  </g>
+  <text x="405" y="220" fill="#122B3A" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="5">DESTINY</text>
+  <path d="M410 267 H970" stroke="#C59A54" stroke-width="3"/>
+  <text x="690" y="317" text-anchor="middle" fill="#536873" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="9">TRAVEL  •  TOURISM</text>
+</svg>
