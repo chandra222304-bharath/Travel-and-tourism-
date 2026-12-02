@@ -61,6 +61,10 @@ img{
 .nav_links li {
   position: relative;
 }
+.container{
+    width:90%;
+    margin:auto;
+}
 
 .nav_links a {
   text-decoration: none;
@@ -84,8 +88,8 @@ img{
 }
 
 .kicker{
-    text-transform:uppercase;
-    font-size:12px;
+    
+    font-size:18px;
     font-weight:700;
     color:#b68b55;
 }
@@ -117,6 +121,7 @@ img{
 .package-card:hover{
     transform:translateY(-8px) scale(1.03);
     box-shadow:0 12px 30px #20332d20;
+    
 }
 .package-card img{
     width:100%;
@@ -141,7 +146,7 @@ img{
 }
 .tag{
     font-size:11px;
-    text-transform:uppercase;
+   
     color:#b68b55;
     font-weight:700;
 }
@@ -190,22 +195,51 @@ footer{
     font-family: "Playfair Display";
     text-align:center;
 }
-@media(max-width:768px){
+@media(max-width:600px){
     .navbar{
         flex-direction:column;
-        gap:15px;
-        padding:10px;
+        gap:0;
+        padding:0;
+        justify
+       
     }
-    .travel_logo{
+    /* .travel_logo{
         height:55px;
-    }
+    } */
     .nav_links{
-        gap:15px;
+        /* gap:15px; */
         flex-wrap:wrap;
         justify-content:center;
     }
-    .nav_links a{
+    /* .nav_links a{
         font-size:15px;
+
+    } */
+    .nav_links{
+        flex-direction:column;
+        list-style-type: none;
+        justify-content: center;
+        gap: 0px;
+        align-items: center;
+    }
+    .navbar{
+        flex-direction:column;
+        gap: 0px;
+        padding:0 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar li:nth-child(1){
+        margin-top: 0px;
+
+    }
+    .logo-box{
+        position:relative;
+        left:12px;
+        gap: 1px;
+        justify-content: center;
+        align-items: center;
+        margin-bottom:0px
     }
     .page-banner{
         padding:50px 0;
@@ -218,7 +252,7 @@ footer{
         padding:50px 0;
     }
     .grid{
-        grid-template-columns:repeat(2,1fr);
+        grid-template-columns:1fr;
         gap:20px;
     }
     .package-card img{
