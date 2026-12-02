@@ -64,7 +64,34 @@
   transform: translateY(-2px);
 }
 
+@media (max-width:600px){
+  .nav_links{
+        flex-direction:column;
+        list-style-type: none;
+        justify-content: center;
+        gap: 0px;
+        align-items: center;
+    }
+    .navbar{
+        flex-direction:column;
+        gap: 0px;
+        padding:0 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar li:nth-child(1){
+        margin-top: 0px;
 
+    }
+    .logo-box{
+        position:relative;
+        left:12px;
+        gap: 1px;
+        justify-content: center;
+        align-items: center;
+        margin-bottom:0px
+    }
+}
 
 .bg-img {
   background-image: url("https://res.cloudinary.com/zeojsyor/image/upload/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg");
