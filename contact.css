@@ -110,7 +110,7 @@
   gap:18px
 }
 .full{
-  grid-column:1/-1
+  grid-column:1;
 }
 .form-panel{
   background:#fff;
@@ -121,84 +121,3 @@
   display:block;
   font-size:.72rem;
   letter-spacing:1px;
-  text-transform:uppercase;
-  font-weight:700;
-  color:black;
-  margin-bottom:7px
-}
-
-.field textarea{
-  min-height:130px;
-  
-}
-.btn{
-  display:inline-block;
-  border:0;
-  border-radius:3px;
-  background:#193a33;
-  color:#fff;
-  padding:13px 22px;
-  font:600 .88rem 'DM Sans',sans-serif;
-  letter-spacing:.2px;
-  cursor:pointer;
-  transition:.2s
-}
-.btn:hover{
-  background:#203f32;
-  transform:translateY(-1px)
-}
-footer{
-    background-color:#1f3b35;
-    color:white;
-    padding:20px 0 20px;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    gap:40px;
-    font-family: "Playfair Display";
-    text-align:center;
-
-
-.font{
-  font-size:large;
-}
-}
-.page-banner h1{
-  font-family:"Playfair Display"; 
-  color:#20332d;
-  font-size:35px;
-}
-.page-banner p{
-  color:#777d74;
-  font-size:20px;
-}
-@media  screen and (max-width: 600px){
-  .nav_links{
-        flex-direction:column;
-        list-style-type: none;
-        justify-content: center;
-        gap: 0px;
-        align-items: center;
-    }
-    .navbar{
-        flex-direction:column;
-        gap: 0px;
-        padding:0 0;
-        justify-content: center;
-        align-items: center;
-    }
-    .navbar li:nth-child(1){
-        margin-top: 0px;
-
-    }
-    .logo-box{
-        position:relative;
-        left:12px;
-        gap: 1px;
-        justify-content: center;
-        align-items: center;
-        margin-bottom:0px
-    }
-
-}
