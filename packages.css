@@ -1,6 +1,4 @@
 
-
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -98,13 +96,13 @@ img {
 }
 
 .kicker {
-    font-size: 18px;
+    font-size:25px;
     font-weight: 700;
     color: #b68b55;
 }
 
 .page-banner h1 {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Roboto';
     font-size: 50px;
     font-weight: 600;
     margin: 8px 0;
@@ -112,9 +110,10 @@ img {
 
 .page-banner p {
     color: #777d74;
+    font-size:20px;
 }
 
-/* Package Section */
+
 .section {
     padding: 88px 0;
 }
