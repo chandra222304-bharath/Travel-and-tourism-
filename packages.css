@@ -1,6 +1,6 @@
 
 
-/* General Styling */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -8,7 +8,7 @@
 }
 
 body {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Roboto';
     color: #20332d;
     background: #f8f6f0;
     line-height: 1.65;
@@ -24,7 +24,7 @@ img {
     max-width: 100%;
 }
 
-/* Navbar */
+
 .nav-container {
     background-color: #F2F2EC;
     position: sticky;
@@ -35,7 +35,7 @@ img {
 
 .navbar {
     max-width: 1450px;
-    width: 90%;
+    
     margin: 0 auto;
     padding: 10px 0;
     display: flex;
@@ -84,13 +84,13 @@ img {
     transform: translateY(-2px);
 }
 
-/* Container */
+
 .container {
     width: 90%;
     margin: auto;
 }
 
-/* Page Banner */
+
 .page-banner {
     background-color: #e9eee7;
     padding: 75px 0;
@@ -119,14 +119,14 @@ img {
     padding: 88px 0;
 }
 
-/* Package Grid - Desktop */
+
 .grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3,1fr);
     gap: 25px;
 }
 
-/* Package Card */
+
 .package-card {
     background-color: #fff;
     box-shadow: 0 8px 30px #20332d0a;
@@ -156,7 +156,7 @@ img {
 }
 
 .package-body h3 {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Roboto';
     font-size: 23px;
     font-weight: 600;
     margin: 8px 0;
@@ -211,7 +211,7 @@ img {
     padding-bottom: 4px;
 }
 
-/* Footer */
+
 footer {
     background-color: #1f3b35;
     color: white;
@@ -221,22 +221,22 @@ footer {
     justify-content: center;
     align-items: center;
     gap: 40px;
-    font-family: "Playfair Display", serif;
+    font-family:"Roboto";
     text-align: center;
 }
 
-/* Tablet - Two Cards Per Row */
+
 @media screen and (max-width: 850px) {
     .grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2,1fr);
         gap: 20px;
     }
 }
 
-/* Mobile - One Card Per Row */
+
 @media screen and (max-width: 600px) {
 
-    /* Navbar */
+    
     .navbar {
         flex-direction: column;
         gap: 0;
@@ -275,7 +275,7 @@ footer {
         height: 55px;
     }
 
-    /* Banner */
+    
     .page-banner {
         padding: 50px 0;
     }
@@ -288,12 +288,12 @@ footer {
         font-size: 16px;
     }
 
-    /* Section */
+    
     .section {
         padding: 50px 0;
     }
 
-    /* One Card Per Row */
+    
     .grid {
         grid-template-columns: minmax(0, 1fr);
         gap: 20px;
@@ -307,7 +307,7 @@ footer {
         padding: 18px;
     }
 
-    /* Footer */
+    
     footer {
         flex-direction: column;
         gap: 15px;
